@@ -39,6 +39,27 @@ const starMaterial = new THREE.MeshBasicMaterial({
 });
 const starSphere = new THREE.Mesh(starGeometry, starMaterial);
 scene.add(starSphere);
+// Throttle the 'wheel' event to run at most once every 2 seconds\
+let lastWheel = 0; 
+
+window.addEventListener('click', () => {
+  const now = Date.now();
+
+  if (now - lastWheel >= 2000) { 
+    lastWheel = now;
+}
+
+    const headings = document.querySelectorAll('.h1');
+    gsap.to(headings, {
+      
+      y: `-=${100}em`, // Move up by one-third of the height
+      duration: 1,
+      ease: 'power2.out'
+    });
+  
+});
+
+
 
 const orbitradius=4.5;
 

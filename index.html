@@ -4,18 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
-<link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.1/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
  <div class="w-full h-screen overflow-hidden"> 
-  <nav class="absolute w-full h-screen bg-gray-900 left-0 top-0 z-10">
-    <div class="flex justify-center items-center h-full space-x-8">
-      <a href="#" class="text-white">Home</a>
-      <a href="#" class="text-white">About</a>
-      <a href="#" class="text-white">Planets</a>
-    </div>
-  </nav>
-  <canvas id="canvas"></canvas>
- </div> 
+  <div class="absolute top-6 left-1/2 -translate-x-1/2 z-20 pointer-events-none text-center">
+  <div class="
+overflow-hidden  w-full  h-[9em] rounded-full ">
+      <h1 class="text-white h-full text-9xl font-bold drop-shadow">Earth</h1>
+      <h1 class="text-white text-9xl h-full font-bold drop-shadow">Scilla</h1>
+      <h1 class="text-white text-9xl h-full font-bold drop-shadow">Venus</h1>
+      <h1 class="text-white text-9xl h-full font-bold drop-shadow">Volcanic</h1>
+  </div>
+    <p class="mt-2 text-white/80 text-sm drop-shadow">Explore the 3D planets scene built with Three.js</p>
+  </div>
+
+  <canvas id="canvas" class="z-10"></canvas>
+ </div>
+ <script type="module" src="/src/main.js"></script>
 </body>
 </html>
